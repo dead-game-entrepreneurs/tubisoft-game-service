@@ -38,7 +38,7 @@ jobs:
     steps:
       # No checkout or execution of PR code. Robin reads its snapshot through GitHub.
       - name: Review pull request
-        uses: antongulin/robin@808e18045c93f80f917a41be8fa3f80fa03d70a0 # v2.13.3
+        uses: antongulin/robin@7405b1eee45c3f0c94aab5c71a0c82d2405a09c3 # v2.13.3
         with:
           github-token: ${{ github.token }}
           llm-api-key: ${{ secrets.LLM_API_KEY }}
